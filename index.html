@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaime Jorge Cordón — Escritor de fantasía y ciencia ficción</title>
+<meta name="description" content="Jaime Jorge Cordón, escritor de fantasía y ciencia ficción. Valentina y el reloj del tiempo y Estirpes de linajes: el comienzo.">
+<style>
+:root{--fondo:#f7f7f7;--blanco:#ffffff;--texto:#202020;--suave:#5a5a5a;--linea:#dddddd;--oscuro:#262626}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.65;font-size:1rem}
+a{color:var(--texto);text-underline-offset:.18em}
+a:hover{color:#000000}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #555555;outline-offset:3px}
+img{max-width:100%;display:block}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.25rem;overflow-x:auto;padding:.7rem .9rem;background:var(--blanco);border-bottom:1px solid var(--linea)}
+nav a{flex:0 0 auto;padding:.45rem .65rem;color:var(--texto);text-decoration:none;font-size:.92rem;font-weight:600}
+nav a:hover{text-decoration:underline}
+main{max-width:1000px;margin:0 auto;padding:0 1.1rem 3rem}
+section{padding:2.6rem 0 .5rem;scroll-margin-top:4.5rem}
+h1,h2,h3{line-height:1.2;letter-spacing:0}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);font-weight:700;margin:1.2rem 0 .6rem}
+h2{font-size:1.75rem;font-weight:700;margin:0 0 1.2rem;padding-bottom:.55rem;border-bottom:1px solid var(--linea)}
+h3{font-size:1.3rem;font-weight:700;margin:.2rem 0 .6rem}
+p{max-width:68ch}.suave{color:var(--suave)}
+.portada{padding-top:1.5rem}
+.portada img{width:100%;max-height:30rem;object-fit:cover;object-position:center 28%;border:1px solid var(--linea);border-radius:6px}
+.lema{margin:.2rem 0 .9rem;color:var(--suave);font-size:1.08rem;font-weight:600}
+.portada p:not(.lema):not(.suave){font-size:1.12rem;line-height:1.6}
+.libro{background:var(--blanco);border:1px solid var(--linea);border-radius:8px;padding:1.25rem;margin:1.25rem 0;display:grid;gap:1.3rem}
+.libro img{width:min(100%,16rem);margin:0 auto;border:1px solid var(--linea)}
+.mapa{margin:1.2rem 0 0}.mapa img{width:100%;border:1px solid var(--linea);border-radius:6px}.mapa figcaption{color:var(--suave);font-size:.9rem;margin-top:.45rem}
+.datos{color:var(--suave);font-size:.92rem;font-weight:600}
+.botones{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.15rem}
+.boton{display:inline-flex;align-items:center;min-height:2.75rem;background:var(--oscuro);color:var(--blanco);text-decoration:none;padding:.6rem 1rem;border:1px solid var(--oscuro);border-radius:6px;font-weight:600}
+.boton:hover{background:#000000;color:var(--blanco)}
+.boton.sec{background:var(--blanco);color:var(--texto);border-color:#bbbbbb}
+.boton.sec:hover{background:#eeeeee;color:#000000}
+blockquote{margin:1.2rem 0;padding:1.1rem 1.25rem;background:var(--blanco);border:1px solid var(--linea);border-left:4px solid #888888;border-radius:0 8px 8px 0}
+blockquote p:first-child{margin-top:0}blockquote p:last-child{margin-bottom:0}
+.tarjetas{display:grid;gap:1rem;margin:1.3rem 0}
+.tarjeta{background:var(--blanco);border:1px solid var(--linea);border-radius:8px;padding:1.15rem}
+.tarjeta a{font-weight:600}
+form{background:var(--blanco);border:1px solid var(--linea);border-radius:8px;padding:1.25rem;max-width:520px}
+label{display:block;margin:.85rem 0 .3rem;font-weight:600}
+input{width:100%;min-height:2.9rem;padding:.65rem .75rem;border:1px solid #bbbbbb;border-radius:6px;background:var(--blanco);color:var(--texto);font:inherit}
+button{min-height:2.9rem;margin-top:1.1rem;background:var(--oscuro);color:var(--blanco);border:1px solid var(--oscuro);border-radius:6px;padding:.65rem 1.1rem;font:inherit;font-weight:600;cursor:pointer}
+button:hover{background:#000000}
+.redes{display:flex;flex-wrap:wrap;gap:.6rem}
+.redes a{padding:.55rem .8rem;background:var(--blanco);border:1px solid #bbbbbb;border-radius:6px;color:var(--texto);text-decoration:none;font-weight:600}
+.redes a:hover{background:#eeeeee}
+footer{padding:1.6rem 1.1rem;border-top:1px solid var(--linea);background:var(--blanco);color:var(--suave);font-size:.9rem;text-align:center}
+@media(min-width:760px){
+ nav{justify-content:center}
+ .portada{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(18rem,.75fr);column-gap:3rem;align-items:center;padding-top:2.8rem}
+ .portada img{grid-column:2;grid-row:1/6;height:28rem}
+ .portada h1,.portada p{grid-column:1}
+ .libro{grid-template-columns:13rem 1fr;padding:1.5rem;gap:2rem}
+ .libro img{width:100%}
+ .tarjetas{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#libros">Libros</a><a href="#fragmento">Lee un fragmento</a><a href="#entrevistas">Entrevistas</a><a href="#autor">El autor</a><a href="#contacto">Contacto</a></nav>
+<main>
+
+<section class="portada">
+<img src="jaime-jorge-cordon.jpg" alt="Jaime Jorge Cordón presentando Valentina y el reloj del tiempo">
+<h1>Jaime Jorge Cordón</h1>
+<p class="lema">Fantasía y ciencia ficción</p>
+<p>Historias para no dejar de leer: viajes en el tiempo, mundos paralelos y personajes que tienen que ganarse su última oportunidad.</p>
+<p class="suave">Figueras, España</p>
+</section>
+
+<section id="libros">
+<h2>Mis libros</h2>
+
+<article class="libro">
+<img src="portada-valentina.jpg" alt="Portada de Valentina y el reloj del tiempo">
+<div>
+<h3>Valentina y el reloj del tiempo</h3>
+<p class="datos">Ciencia ficción · Avant Editorial · 2022</p>
+<p>Valentina tiene 19 años y recibe una carta de un tío que no sabía que existía, con una herencia. Su abuela dice que su tío estaba loco, que solo pensaba en viajes en el tiempo. Valentina vuela a Lucerna, en Suiza, a recoger la herencia y a saber qué les ocurrió a sus padres, que murieron cuando ella tenía dos años. Ahí comienza una aventura que la cambiará y la hará más fuerte.</p>
+<div class="botones">
+<a class="boton" href="https://www.casadellibro.com/libro-valentina-y-el-reloj-del-tiempo/9788418844959/12784159">Casa del Libro</a>
+<a class="boton sec" href="https://share.google/9gfznzJu2JkGF1yGW">Amazon</a>
+<a class="boton sec" href="#descarga">Primer capítulo gratis</a>
+</div>
+</div>
+</article>
+
+<article class="libro">
+<img src="portada-estirpes.jpg" alt="Portada de Estirpes de linajes: el comienzo">
+<div>
+<h3>Estirpes de linajes: el comienzo</h3>
+<p class="datos">Fantasía · Caligrama Editorial · 2022</p>
+<p>Cinco almas que conservan todos sus recuerdos son enviadas a un mundo paralelo mágico. Allí tienen una última oportunidad.</p>
+<figure class="mapa"><img src="mapa-estirpes.jpg" alt="Mapa del mundo de Estirpes de linajes"><figcaption>El mapa del mundo de <em>Estirpes de linajes</em>.</figcaption></figure>
+<div class="botones">
+<a class="boton" href="https://www.elcorteingles.es/libros/A46153271-estirpes-de-linajes-el-comienzo-tapa-blanda/">El Corte Inglés</a>
+<a class="boton sec" href="https://www.casadellibro.com/libro-estirpes-de-linajes-el-comienzo/9788419551122/13367243">Casa del Libro</a>
+<a class="boton sec" href="https://share.google/S7QNogkI77PVrzzDd">Amazon</a>
+</div>
+</div>
+</article>
+</section>
+
+<section id="fragmento">
+<h2>Lee un fragmento</h2>
+<h3>Valentina y el reloj del tiempo · Capítulo 1</h3>
+<blockquote>
+<p>Os contaré una historia de una chica que vive en Gerona, es huérfana y vive con su abuela. No conoce a nadie más porque sus padres murieron cuando tenía 2 años y apenas se acuerda de ellos.</p>
+<p>Se llama Valentina y tiene 19 años. Es una chica muy impulsiva, no piensa antes de actuar. Le gusta todo tipo de música, pero es más de heavy o rock. Es alta, con ojos verdes y cabello de color castaño. Convive con su abuela Thalía que tiene 78 años y tienen una Setter inglés de tres colores llamada Mia. Viven en un barrio tranquilo de Girona, en un piso muy acogedor. Ahora es cuando empieza la historia y ya hice las presentaciones.</p>
+<p>Un día como cualquier otro, Valentina volvía de trabajar y fue a mirar el buzón. Todo eran facturas, propaganda, etc. Entre todo el correo, encontró una carta que procedía de Lucerna (Suiza); ella extrañada la abrió y empezó a leerla.</p>
+</blockquote>
+</section>
+
+<section id="descarga">
+<h2>El primer capítulo, gratis</h2>
+<p>Déjame tu nombre y tu correo y te envío el primer capítulo de <em>Valentina y el reloj del tiempo</em>.</p>
+<!-- BORRADOR: formulario sin conectar. No envía ni guarda ningún dato. -->
+<form id="form-capitulo">
+<label for="nombre">Nombre</label>
+<input id="nombre" name="nombre" type="text" autocomplete="name" required>
+<label for="correo">Correo electrónico</label>
+<input id="correo" name="correo" type="email" autocomplete="email" required>
+<button type="submit">Quiero el primer capítulo</button>
+<p id="aviso" class="suave" role="status"></p>
+</form>
+</section>
+
+<section id="entrevistas">
+<h2>Entrevistas y concursos</h2>
+<p>En mi canal <strong>Jaime Jorge Cordón</strong> comparto mis libros, entrevistas con otros escritores y concursos. Charlas cercanas entre escritores, para hablar de historias, de cómo nacen y de todo lo que hay detrás de un libro.</p>
+<div class="tarjetas">
+<div class="tarjeta">
+<h3>Charla con mi amigo José Cabrera</h3>
+<p>Una charla muy especial para mí con el escritor José Cabrera.</p>
+<p><a href="https://youtu.be/3xi-GdUq9iI">Ver la charla en YouTube</a></p>
+</div>
+<div class="tarjeta">
+<h3>El proceso de la escritura</h3>
+<p>Conversación con la escritora Mónica sobre cómo se escribe una historia.</p>
+<p><a href="https://www.youtube.com/watch?v=1IFDN1jgM7o">Ver en YouTube</a></p>
+</div>
+</div>
+<p>¿Escribes y te apetece venir a charlar? Escríbeme a <a href="mailto:nobus1724@gmail.com">nobus1724@gmail.com</a>.</p>
+</section>
+
+<section id="autor">
+<h2>Sobre el autor</h2>
+<p>Soy Jaime Jorge Cordón, escritor de fantasía y ciencia ficción. Nací en Girona en 1989 y escribo desde los catorce años: poesía, relatos y narrativa.</p>
+<p>Soy el autor de <em>Valentina y el reloj del tiempo</em> y de <em>Estirpes de linajes: el comienzo</em>. Más de un lector me ha dicho que, al leerlos, los ve y los vive como una película en su cabeza.</p>
+<p>Además de escribir, en mi canal Jaime Jorge Cordón entrevisto a otros escritores y comparto concursos y charlas sobre libros. Vivo en Figueras, España.</p>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p>Para lectoras y lectores, editoriales, entrevistas y colaboraciones: <a href="mailto:nobus1724@gmail.com">nobus1724@gmail.com</a></p>
+<p class="redes">
+<a href="https://www.instagram.com/jaimejorgecordon/">Instagram</a>
+<a href="https://www.tiktok.com/@nobus_17">TikTok</a>
+<a href="https://www.facebook.com/profile.php?id=100082801840718">Facebook</a>
+<a href="https://www.youtube.com/@jaimejorgecordonjorgecordo9459">YouTube · Jaime Jorge Cordón</a>
+<a href="https://www.linkedin.com/in/jaime-jorge-cordón-850961267">LinkedIn</a>
+</p>
+</section>
+
+</main>
+<footer>© Jaime Jorge Cordón · Fantasía y ciencia ficción</footer>
+<script>
+document.getElementById('form-capitulo').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('aviso').textContent = 'Borrador: el formulario aún no está conectado y no se ha enviado ningún dato.';
+});
+</script>
+</body>
+</html>

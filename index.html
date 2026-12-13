@@ -98,7 +98,7 @@ footer{padding:1.6rem 1.1rem;border-top:1px solid var(--linea);background:var(--
 <div class="botones">
 <a class="boton" href="https://www.casadellibro.com/libro-valentina-y-el-reloj-del-tiempo/9788418844959/12784159">Casa del Libro</a>
 <a class="boton sec" href="https://share.google/9gfznzJu2JkGF1yGW">Amazon</a>
-<a class="boton sec" href="#descarga">Primer capítulo gratis</a>
+<a class="boton sec" href="#descarga">Prólogo y primer capítulo gratis</a>
 </div>
 <div class="musica">
 <h4>La música que acompaña a Valentina</h4>
@@ -126,6 +126,7 @@ footer{padding:1.6rem 1.1rem;border-top:1px solid var(--linea);background:var(--
 <a class="boton" href="https://www.elcorteingles.es/libros/A46153271-estirpes-de-linajes-el-comienzo-tapa-blanda/">El Corte Inglés</a>
 <a class="boton sec" href="https://www.casadellibro.com/libro-estirpes-de-linajes-el-comienzo/9788419551122/13367243">Casa del Libro</a>
 <a class="boton sec" href="https://share.google/S7QNogkI77PVrzzDd">Amazon</a>
+<a class="boton sec" href="#descarga">Prólogo y primer capítulo gratis</a>
 </div>
 <div class="musica">
 <h4>La música que acompaña a Estirpes</h4>
@@ -154,17 +155,21 @@ footer{padding:1.6rem 1.1rem;border-top:1px solid var(--linea);background:var(--
 </section>
 
 <section id="descarga">
-<h2>El primer capítulo, gratis</h2>
-<p>Déjame tu nombre y tu correo y te envío el primer capítulo de <em>Valentina y el reloj del tiempo</em>.</p>
-<!-- BORRADOR: formulario sin conectar. No envía ni guarda ningún dato. -->
-<form id="form-capitulo">
-<label for="nombre">Nombre</label>
-<input id="nombre" name="nombre" type="text" autocomplete="name" required>
-<label for="correo">Correo electrónico</label>
-<input id="correo" name="correo" type="email" autocomplete="email" required>
-<button type="submit">Quiero el primer capítulo</button>
-<p id="aviso" class="suave" role="status"></p>
-</form>
+<h2>Prólogo y primer capítulo, gratis</h2>
+<p>Elige el libro y déjame tu nombre y tu correo en el formulario. Al enviarlo verás el enlace para descargar solo el prólogo y el primer capítulo.</p>
+<div class="tarjetas">
+<div class="tarjeta">
+<h3>Valentina y el reloj del tiempo</h3>
+<p>Prólogo y capítulo 1.</p>
+<p><a class="boton" href="https://docs.google.com/forms/d/e/1FAIpQLSfJIEPAze_RgU7An3KnwcYoK8D3euvydeTeTyjnjkqbzNvQIA/viewform">Registrarme y leer Valentina</a></p>
+</div>
+<div class="tarjeta">
+<h3>Estirpes de linajes: el comienzo</h3>
+<p>Prólogo, mapa del mundo y capítulo 1.</p>
+<p><a class="boton" href="https://docs.google.com/forms/d/e/1FAIpQLSdYaOi-UFTVSfzEp0glIEbFWvN2jgYHcx_hp9htAzQayiCYDw/viewform">Registrarme y leer Estirpes</a></p>
+</div>
+</div>
+<p class="suave">Tus datos los guarda Jaime Jorge Cordón solo para darte el capítulo que pides y llevar el registro de lectores. No se venden ni se ceden para publicidad. Puedes pedir que se borren escribiendo a <a href="mailto:nobus1724@gmail.com">nobus1724@gmail.com</a>.</p>
 </section>
 
 <section id="entrevistas">
@@ -206,11 +211,5 @@ footer{padding:1.6rem 1.1rem;border-top:1px solid var(--linea);background:var(--
 
 </main>
 <footer>© Jaime Jorge Cordón · Fantasía y ciencia ficción</footer>
-<script>
-document.getElementById('form-capitulo').addEventListener('submit', function (e) {
-  e.preventDefault();
-  document.getElementById('aviso').textContent = 'Borrador: el formulario aún no está conectado y no se ha enviado ningún dato.';
-});
-</script>
 </body>
 </html>
